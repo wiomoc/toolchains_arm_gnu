@@ -122,6 +122,12 @@ def _impl(ctx):
         "strip",
     )
 
+    action_configs += _action_configs(
+        ctx,
+        [ACTION_NAMES.objcopy_embed_data],
+        "objcopy",
+    )
+
     dbg_feature = feature(
         name = "dbg",
         flag_sets = [
